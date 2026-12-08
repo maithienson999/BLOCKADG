@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 20261207105336065
+! Version: 20261208132156614
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
 ! Title: ABPVN List | AdGuard
-! Last modified: 07 Dec 2026 10:53:36 UTC+7
-! Diff-Path: patches/20261207105336065.patch#abpvn_adguard
+! Last modified: 08 Dec 2026 13:21:56 UTC+7
+! Diff-Path: patches/20261208132156614.patch#abpvn_adguard
 ! Diff-Expires: 60 minutes
 ! Expires: 1 days (update frequency)
 !
@@ -142,12 +142,12 @@
 ||iamcdn.net/players/playhydraxs.min.js
 ||iili.io^*.gif$image,domain=phimtuoitho.tv
 ||image.cdend.com^*.gif$image,domain=www.pumpcrate.com
-||imagedelivery.net^$image,domain=motphimchilll.buzz
+||imagedelivery.net^$image,domain=motphimchilll.help
 ||images.tuyensinh247.com^*.gif$third-party
 ||img.iketqua.com^*.gif$image
 ||img.lazcdn.com^*.gif$image,domain=tctruyen.org
 ||ipatool.codevn.net/inject-dylib/js/bootstraps.min.js
-||kenhgamez.cc^*.gif
+||kenhgamez.net^*.gif
 ||kenhthethaotv.com/wp-content/plugins/popup-builder/public/js/PopupBuilder.js$script,~third-party
 ||khophim.org/campaign-*$image
 ||khotruyen.ac/banner_image/$image
@@ -166,9 +166,6 @@
 ||nettruyenar.com/public/assets/js/pop$script,~third-party
 ||nettruyenviet10.com/assets/js/ads/$script
 ||nettruyenviet10.com/assets/js/pop$script
-||newoneinoldoneout.pro/banners-web/$image,domain=nettruyenar.com|nettruyenviet10.com
-||newoneinoldoneout.pro/popup$script,domain=nettruyenar.com|nettruyenviet10.com
-||newoneinoldoneout.pro/zrlosadr.js$script,domain=nettruyenar.com
 ||nhipcaudautu.vn/*gafin$script
 ||nhipcaudautu.vn/Media/*.gif
 ||onewayind.com/uploads/*-www.worldsbiggestwaterslide.com-*.
@@ -589,7 +586,7 @@ motchilltvphim.com,subnhanh.plus###popup_banner_beta
 motchilltvphim.com,subnhanh.plus##.sda-catfish
 motchillw.ac##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 motchillxe.cc##.overlay-1
-motphimchilll.buzz###catfish_ad_top
+motphimchilll.help###catfish_ad_top
 motphimz.to##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 nettruyen17s.com##.ad_info
 nettruyen17s.com##.ads_insert_shop
@@ -930,7 +927,7 @@ www.vnjpclub.com#@#.adunit
 @@||cdn.adxcontent.com/vlxx/vl-inplayer-adx.js
 @@||pagead2.googlesyndication.com^$domain=gaingon3d.com|cap3.video|qmh.garden
 docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
-||ads.bizwd.net^$image,domain=ayudasenergia.com
+||ads.bizwd.net^$image,domain=enpanovara.com
 ||agtcmuohbt.in^
 ||blogger.googleusercontent.com^*.gif$image,domain=www.gvnvh18z.com
 ||bullionglidingscuttle.com/lv/esnk/2031811/code.js$domain=lxmanga.top,rewrite=abp-resource:blank-js
@@ -964,6 +961,7 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 ||phe69.men^*.gif
 ||phimsexhayvne.com^*.gif$image
 ||phimsexsuong3x.net^*.gif$image
+||phimsexvungchom.com^*.gif$image
 ||qmanga.art/banner_image/$image
 ||qmhv3.lat/api/ads$xmlhttprequest
 ||qmhv3.lat/uploads/banners/$image,domain=qmhv3.lat
@@ -975,7 +973,6 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 ||sexdiaryx.to$csp=script-src 'self' 'unsafe-eval'
 ||sexmupxinh.net^*.gif$image,domain=sexmupxinh.net
 ||sexviet88.cam^*.gif
-||sexvietmovies.com^*.gif$image
 ||sharelink.me/images/*.gif$domain=sexviet69.cc
 ||truyensextv.com/anh/$image
 ||truyensextv.com^*.gif
@@ -992,10 +989,8 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 ||xnhau.blog^$media,domain=xnhau.sale
 !---------- ABPVN Adult Element Hide ---------------
 18tube.uk##.ads-gated
-3xhd.net,sexmupxinh.net,sexhihi3x.com,sexvietmovies.com##.xx-ads
 @@||lxmanga.top$generichide
-ayudasenergia.com###popup-ad-box
-ayudasenergia.com##.banner-ad
+binphim.net,sexmupxinh.net,sexhihi9x.biz,phimsexvungchom.com##.xx-ads
 buomtv.guru##._1vguhxv.cosll6e._3yp41v.row-3.lgy>._1lbf8q9
 buomtv.guru##._1vguhxv.cwzsl22.czdj0j5.c1skg1w3.c1q1n9rc.c1f8a55r.c2wbcgy.c1qs0lzc.cq980mc.cosll6e.cjq7bud.c10dklm2.c1xtmnwt.dlnefd1
 buomtv.guru##._9xtpcl.c1mnguco.c9pdtme.c1q1n9rc.c1f8a55r.c2wbcgy.c1qs0lzc.cq980mc.cosll6e.cxngf0m.c199xq07.c1xtmnwt
@@ -1014,6 +1009,8 @@ cliphot69.garden###custom_html-42
 cliphotvn69.com,dynadot.rsocdomains.com,cliphot69.garden,www.gvnvh18z.com,phimsexhayvne.com,sayhentai.cx,xamvn.help,sexviet69.cc##.float-ck-center-lt
 damconuong.cafe##.catfish-ad
 damconuong.cafe##a[rel="nofollow"]
+enpanovara.com###popup-ad-box
+enpanovara.com##.banner-ad
 fullcliphot.org##div#recent-content:nth-of-type(1)
 fullcliphot.org,fulllivehot.us,clipphot.co##.cashfish
 fullcliphot.org,fulllivehot.us,clipphot.co##.mini-player
@@ -1043,7 +1040,11 @@ phim18hd.site##.cash-fish-pc
 phim18hd.site##.preload-pc
 phim18hd.site##.top-mobile-banner
 phim18hd.site##.under-player-pc-banner
-phimsexsuong3x.net,sexhihi3x.com,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
+phimsexsuong3x.net,sexhihi9x.biz,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
+phimsexvungchom.com###vl-header-wrapper
+phimsexvungchom.com##.vl-underplayer-wrapper
+phimsexvungchom.com##body {overflow: auto !important}
+phimsexvungchom.com##body>div
 play.zpic.org##.btm_bar
 play.zpic.org##div.ad-container
 qmhv3.lat##.global-sticky-ads
@@ -1066,14 +1067,10 @@ rphang.land##div.samCodeUnit[data-position="footer_fixed"]
 rphang.land##div.samItem:has(video.topmobileads)
 sayhentai.cx#@#.c-ads
 sexmupxinh.net##.catfix
-sexmupxinh.net,sexhihi3x.com,laalmirchitakeaway.co.uk##.catfish-top
+sexmupxinh.net,sexhihi9x.biz,laalmirchitakeaway.co.uk##.catfish-top
 sexphimhayw.pro,xphimsexvl.com##.quangcaomobile
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
 sextop.asia,dynadot.rsocdomains.com###video_player ~ div[id]
-sexvietmovies.com###vl-header-wrapper
-sexvietmovies.com##.vl-underplayer-wrapper
-sexvietmovies.com##body {overflow: auto !important}
-sexvietmovies.com##body>div
 streamobs.net###AgeModal
 thefaplive.com###backgroundPopupp
 thefaplive.com###ds_top
@@ -1137,9 +1134,8 @@ beatvn.online#%#//scriptlet("abort-current-inline-script", "document.addEventLis
 cafef.vn,gamek.vn,genk.vn,kenh14.vn,soha.vn,tuoitre.vn,afamily.vn,thanhnien.vn#%#//scriptlet("abort-current-inline-script", "Object.defineProperty", "ADMStorageFileCDN")
 cafef.vn,gamek.vn,genk.vn,kenh14.vn,soha.vn,tuoitre.vn,afamily.vn,thanhnien.vn#%#//scriptlet("set-constant", "ADMStorageFileCDN", "noopFunc")
 cap3.video,qmh.garden#%#//scriptlet("abort-on-property-read", "sessionStorage")
-cdn.codexa.fun#%#//scriptlet("abort-current-inline-script", "$", "arrDirectLink")
 chotlo3s.com#$##header {margin-top: 0!important}
-cliphubs.com,viet69hayz.club,clipphot.co,sexvietmovies.com#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "pop")
+cliphubs.com,viet69hayz.club,clipphot.co,phimsexvungchom.com#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "pop")
 coiphimsexonline.com#%#//scriptlet("abort-current-inline-script", "window.addEventListener", "Ads")
 cunghocvui.com,checkscam.vn#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "open")
 freeplayervideo.com,abysscdn.com,player-cdn.com,playhydrax.com#%#//scriptlet("abort-current-inline-script", "document.getElementById", "openPop")
@@ -1149,7 +1145,7 @@ giovang.hair#%#//scriptlet("json-prune", "0.default_ads_video")
 gocmod.com#%#//scriptlet("abort-current-inline-script", "jQuery", "popup")
 haysexvn.shop#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "adx")
 hentaibox.top#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "popunder")
-hentaibox.top,3xhd.net,cliphot69.garden,doctruyen3qhub.club,qmanga.art,hentaivkl.pro,buomtv.guru,truyenvn.sbs,javtiful.com,quatvn.here,phimsexhayvne.com,phim18hd.site,sexviet88.cam,sexmupxinh.net,demo.14412882.com,hhtq5.vip,damconuong.cafe,truyenqqko.com,phimsexsuong3x.net,sayhentai.cx,lxmanga.top,ww6.motphimy.com,www.sieutamphim.cloud,vevocloud.com,ftscontent.com,viet69.be,viet69vn.at,misskon.com,luottruyen22.com#%#//scriptlet("abort-current-inline-script", "WebAssembly", "instantiate")
+hentaibox.top,binphim.net,cliphot69.garden,doctruyen3qhub.club,qmanga.art,hentaivkl.pro,buomtv.guru,truyenvn.sbs,javtiful.com,quatvn.here,phimsexhayvne.com,phim18hd.site,sexviet88.cam,sexmupxinh.net,demo.14412882.com,hhtq5.vip,damconuong.cafe,truyenqqko.com,phimsexsuong3x.net,sayhentai.cx,lxmanga.top,ww6.motphimy.com,www.sieutamphim.cloud,vevocloud.com,ftscontent.com,viet69.be,viet69vn.at,misskon.com,luottruyen22.com#%#//scriptlet("abort-current-inline-script", "WebAssembly", "instantiate")
 hh2d.top#%#//scriptlet("abort-current-inline-script", "$", "adblock")
 hhtq.sh###overlay
 hhtq.sh,phimchautinhtri.net#$#html {overflow: auto!important;}
@@ -1163,7 +1159,6 @@ linkneverdie.net,linkneverdie.top,linkneverdie2.com#%#//scriptlet("abort-current
 linkneverdie.net,linkneverdie.top,linkneverdie2.com#%#//scriptlet("abort-on-property-read", "pushOnPage")
 linkneverdie.net,linkneverdie.top,linkneverdie2.com#%#//scriptlet("prevent-setTimeout", "DisplayAHTML", "5001")
 linkneverdie.net,linkneverdie.top,linkneverdie2.com#%#//scriptlet("prevent-setTimeout", "callback", "6004")
-lottedira.store,tekora.fun#%#//scriptlet("abort-current-inline-script", "$", "aff")
 lrepacks.net#%#//scriptlet("abort-current-inline-script", "JSON.parse", "break;case $.")
 lxmanga.top#%#//scriptlet("abort-current-inline-script", "$", "PopUnder")
 monkeydtruyen.com##.affClick
@@ -1172,13 +1167,14 @@ moontruyen.com#%#//scriptlet("abort-current-inline-script", "$", "open")
 motchilltvphim.com#%#//scriptlet("abort-current-inline-script", "jQuery", "click_time")
 motchillw.ac#%#//scriptlet("prevent-addEventListener", "click", "sessionStorage")
 motchillw.ac,fcloud.live#%#//scriptlet("prevent-addEventListener","click", "links")
-mv.phimmoiaz.cc,animesub.site,zpic.org,javgiga.wordpress.com,hoctot.hocmai.vn,truyenfull.live,player.phimapi.com,sachmoi.net,xfast.sbs,anime47.best,x.phimsexvn1.co.uk,qmhsex.website,cdn.codexa.fun#%#//scriptlet("abort-on-property-read", "open")
+mv.phimmoiaz.cc,animesub.site,zpic.org,javgiga.wordpress.com,hoctot.hocmai.vn,truyenfull.live,player.phimapi.com,sachmoi.net,xfast.sbs,anime47.best,x.phimsexvn1.co.uk,qmhsex.website#%#//scriptlet("abort-on-property-read", "open")
 nettruyenar.com,hhvsub1.com#%#//scriptlet("abort-current-inline-script", "WebAssembly", "globalThis")
 nettruyenviet10.com#%#//scriptlet("abort-current-inline-script", "JSON", "fromCharCode")
 ombak700.org#%#//scriptlet("abort-on-property-read", "sp")
 onflix.lat#%#//scriptlet("prevent-addEventListener", "click", "fast_link")
 phimchautinhtri.net##.popmake-overlay
 phimmoihd.shop#%#//scriptlet("set-session-storage-item", "preroll-played", "1")
+phimsexvungchom.com#$#body {overflow: auto!important;}
 phimtuoitho.tv#%#//scriptlet("abort-current-inline-script", "document.documentElement", "break;case $.")
 plcdn.xyz#%#//scriptlet("abort-on-property-read", "ads")
 plcdn.xyz#%#//scriptlet("abort-on-property-read", "adsPlayer")
@@ -1198,7 +1194,6 @@ rophimz.to,motphimz.to,phimmoic.vc#%#//scriptlet("prevent-addEventListener", "cl
 rphang.land,misskon.com#%#//scriptlet("abort-current-inline-script", "document.querySelectorAll", "popMagic")
 sex.javnong.cc#%#//scriptlet("abort-on-property-read", "Math.round")
 sexmupxinh.net#%#//scriptlet("abort-on-property-read", "Cookies")
-sexvietmovies.com#$#body {overflow: auto!important;}
 subnhanh.plus#%#//scriptlet("abort-current-inline-script", "$", "pop")
 tophim.hair#%#//scriptlet("prevent-addEventListener", "click", "pop")
 tram3d.cam#%#//scriptlet("abort-current-inline-script", "setTimeout", "appendChild")
@@ -1206,7 +1201,7 @@ tram3d.cam,animevietsub.zone#%#//scriptlet("abort-current-inline-script", "eval"
 tram3d.net#%#//scriptlet("abort-current-inline-script", "document.createElement", ";break;case")
 truyenfull.live#%#//scriptlet("set-constant", "ads_show", "0")
 truyensextv.com,yanhh3d.you,x.chinav.sex#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "opup")
-truyensieuhay.com,animesub.site,quangcaoyenbai.com,phimoinhat.sbs,thefaplive.com,mv.dailyphimz.com,mv.phimbathu.one,sexhihi3x.com,anime47.best,phimhdc.com,honghotduongpho.vn,comong.info,qmhsex.website#%#//scriptlet("abort-on-property-read", "document.cookie")
+truyensieuhay.com,animesub.site,quangcaoyenbai.com,phimoinhat.sbs,thefaplive.com,mv.dailyphimz.com,mv.phimbathu.one,sexhihi9x.biz,anime47.best,phimhdc.com,honghotduongpho.vn,comong.info,qmhsex.website#%#//scriptlet("abort-on-property-read", "document.cookie")
 vailonxx.me#%#//scriptlet("abort-current-inline-script", "jQuery", "window.open")
 vinaurl.net#%#//scriptlet("abort-on-property-read", "oneClick")
 vndoc.com#%#//scriptlet("set-constant", "seconds", "0")
